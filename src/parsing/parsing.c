@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   parsing.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: arthurascedu <arthurascedu@student.42ly    +#+  +:+       +#+        */
+/*   By: croy <croy@noreply42.invalid>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2023/04/03 10:19:54 by arthurasced       #+#    #+#             */
-/*   Updated: 2023/04/03 14:18:52 by arthurasced      ###   ########lyon.fr   */
+/*   Updated: 2023/04/03 16:26:12 by croy             ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,11 +22,11 @@ void	print_tokens_linked_list(t_token* head) {
     }
 }
 
-int	main(void)
+/* int	main(void)
 {
 	t_token	*tokens;
 
 	tokens = getting_line();
 	print_tokens_linked_list(tokens);
 	return (0);
-}
+} */
