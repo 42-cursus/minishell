@@ -1,22 +1,19 @@
 # minishell
 
-[![Norminette CI](https://github.com/42-tronc/minishell/actions/workflows/norm.yml/badge.svg?branch=master)](https://github.com/42-tronc/minishell/actions/workflows/norm.yml)
-[![Makefile CI](https://github.com/42-tronc/minishell/actions/workflows/make.yml/badge.svg)](https://github.com/42-tronc/minishell/actions/workflows/make.yml)
+> A simple shell written in C, a small version of bash.
 
-[![croy's 42 minishell Score](https://badge42.vercel.app/api/v2/clks1zewm004008lbv2c5fhru/project/3053512)](https://github.com/42-tronc/minishell/)
+42 school project (cursus).
+
+[![Norminette CI](https://github.com/42-cursus/minishell/actions/workflows/norm.yml/badge.svg?branch=master)](https://github.com/42-cursus/minishell/actions/workflows/norm.yml)
+[![Makefile CI](https://github.com/42-cursus/minishell/actions/workflows/make.yml/badge.svg)](https://github.com/42-cursus/minishell/actions/workflows/make.yml)
+
+[![croy's 42 minishell Score](https://badge42.vercel.app/api/v2/clks1zewm004008lbv2c5fhru/project/3053512)](https://github.com/42-cursus/minishell/)
+
+## Overview
 
 This project is about creating a simple shell - your own little bash - and will give you a lot of experience with processes and file descriptors.
 
-<details>
-  <summary><u>Table of Contents</u></summary>
-
-- [Mandatory Part](#mandatory-part)
-- [Bonus Part](#bonus-part)
-
-</details>
-
-
-## Mandatory part
+### Mandatory part
 
 | | |
 |-|-|
@@ -27,7 +24,7 @@ This project is about creating a simple shell - your own little bash - and will 
 | **External functs.** | readline, rl_clear_history, rl_on_new_line, rl_replace_line, rl_redisplay, add_history, printf, malloc, free, write, access, open, read, close, fork, wait, waitpid, wait3, wait4, signal, sigaction, sigemptyset, sigaddset, kill, exit, getcwd, chdir, stat, lstat, fstat, unlink, execve, dup, dup2, pipe, opendir, readdir, closedir, strerror, perror, isatty, ttyname, ttyslot, ioctl, getenv, tcsetattr, tcgetattr, tgetent, tgetflag, tgetnum, tgetstr, tgoto, tputs |
 | **Libft authorized** | Yes |
 
-### Description
+#### Description
 
 Write a shell. Your shell should:
 
@@ -61,3 +58,44 @@ Write a shell. Your shell should:
   - exit with no options
 
 **Note:** The readline() function can cause memory leaks. You don’t have to fix them. But that doesn’t mean your own code, yes the code you wrote, can have memory leaks
+
+## Build / Setup
+
+You need the readline development library.
+
+```sh
+git clone https://github.com/42-cursus/minishell.git
+cd minishell
+git config submodule.libft.url https://github.com/42-cursus/libft.git
+git submodule update --init libft
+```
+
+```sh
+make
+```
+
+`make clean`, `make fclean`, `make re` and `make norm` (needs `norminette`) are also available.
+
+## Usage
+
+```sh
+./minishell
+```
+
+It takes no arguments.
+
+`test_cd.sh` and `test_unset.sh` type commands into the focused window with `xdotool`.
+
+## Structure
+
+- `src/parsing/` — tokens, expansion, quotes, syntax errors, signals
+- `src/exec/` — builtins, redirections, heredoc, pipes
+- `src/utils/` — main loop
+- `header/` — `minishell.h`
+- `libft/` — submodule
+- `subjects/` — subject and notes on the allowed functions
+
+## Team
+
+- croy (maplepy)
+- Arthur Ascedu (aascedu)
